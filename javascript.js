@@ -30,3 +30,16 @@ const actual = max - 13;
 const percentage = actual/max;
 
 console.log(percentage)
+
+function favoriteAnimal(animal) {
+    return animal + " is my favorite animal!"
+}
+
+const message = favoriteAnimal('Goat')
+console.log(message)
+
+function favoriteAnimal(animal) {
+    return animal + " is my favorite animal!"
+}
+
+console.log(favoriteAnimal('Goat'))
